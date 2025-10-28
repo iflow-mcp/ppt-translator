@@ -1,5 +1,5 @@
 [project]
-name = "ppt-translator"
+name = "iflow-mcp_ppt-translator"
 version = "1.0.4"
 description = "PowerPoint Translator using Amazon Bedrock"
 readme = "README.md"
