@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp_ppt-translator"
-version = "1.0.4"
+version = "1.0.5"
 description = "PowerPoint Translator using Amazon Bedrock"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -14,6 +14,7 @@ dependencies = [
 
 [project.scripts]
 ppt-translate = "ppt_translator.cli:cli"
+mcp_server = "mcp_server:main"
 
 [tool.setuptools.packages.find]
 include = ["ppt_translator*"]
